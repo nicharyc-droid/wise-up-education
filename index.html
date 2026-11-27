@@ -35,7 +35,7 @@
       font-family: "Sarabun", "Noto Sans Thai", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       background-color: var(--bg-paper);
       color: var(--ink);
-      line-height: 1.6;
+      line-height: 1.65;
       min-height: 100vh;
     }
 
@@ -43,7 +43,7 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(250, 249, 246, 0.94);
+      background: rgba(250, 249, 246, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -78,7 +78,7 @@
       font-size: 0.75rem;
       background: var(--sage-light);
       color: var(--sage-dark);
-      padding: 2px 8px;
+      padding: 2px 9px;
       border-radius: 999px;
       font-weight: 600;
     }
@@ -108,7 +108,7 @@
 
     .tab-btn.active {
       background: var(--sage-dark);
-      color: #fff;
+      color: #FFFFFF;
     }
 
     main {
@@ -145,15 +145,15 @@
     }
 
     .hero h1 {
-      font-size: clamp(1.6rem, 3vw, 2.3rem);
-      line-height: 1.25;
+      font-size: clamp(1.55rem, 2.9vw, 2.2rem);
+      line-height: 1.3;
       margin-bottom: 12px;
       color: var(--ink);
     }
 
     .hero p {
       color: var(--muted);
-      font-size: 1rem;
+      font-size: 0.98rem;
       margin-bottom: 18px;
     }
 
@@ -212,7 +212,7 @@
 
     .btn-primary {
       background: var(--sage-dark);
-      color: #fff;
+      color: #FFFFFF;
     }
 
     .btn-primary:hover {
@@ -249,7 +249,7 @@
     }
 
     .stat-num {
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       font-weight: 800;
       color: var(--sage-dark);
     }
@@ -287,7 +287,7 @@
 
     .chip.active {
       background: var(--sage);
-      color: #fff;
+      color: #FFFFFF;
       border-color: var(--sage);
     }
 
@@ -323,7 +323,7 @@
     }
 
     .card h3 {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: var(--ink);
       margin-top: 6px;
     }
@@ -507,13 +507,13 @@
 
     .msg-user {
       background: var(--sage-dark);
-      color: #fff;
+      color: #FFFFFF;
       align-self: flex-end;
     }
 
     .msg-meta {
       font-size: 0.74rem;
-      opacity: 0.75;
+      opacity: 0.78;
       margin-bottom: 3px;
       font-weight: 700;
     }
@@ -523,7 +523,7 @@
       bottom: 20px;
       right: 20px;
       background: var(--ink);
-      color: #fff;
+      color: #FFFFFF;
       padding: 12px 18px;
       border-radius: 12px;
       font-size: 0.9rem;
@@ -591,32 +591,32 @@
         <div>
           <div class="hero-badges">
             <span class="badge badge-verified">✓ Academic Verified</span>
-            <span class="badge badge-blue">ผู้สร้างได้ราคาตั้ง 100%</span>
-            <span class="badge badge-warm">ไม่มีโฆษณาปั่นอันดับ</span>
+            <span class="badge badge-blue">ผู้สร้างได้รับราคาสุทธิ 100%</span>
+            <span class="badge badge-warm">ไม่มีการขายพื้นที่โฆษณา</span>
           </div>
-          <h1>แบ่งปันชีตสรุปอย่างมีจริยธรรม เพื่อนช่วยเพื่อน เติบโตไปด้วยกัน</h1>
+          <h1>ระบบแลกเปลี่ยนสรุปการเรียนอย่างมีจริยธรรม เพื่อส่งเสริมการเรียนรู้ร่วมกัน</h1>
           <p>
-            แพลตฟอร์มแลกเปลี่ยนสรุปการเรียนระดับมัธยมที่เคารพสิทธิผู้สร้างเนื้อหา
-            คัดกรองคุณภาพเชิงวิชาการ ปกป้องไฟล์ด้วยระบบลายน้ำและ DRM และเปิดพื้นที่ถาม-ตอบอย่างปลอดภัย
+            แพลตฟอร์มกลางสำหรับแบ่งปันสรุปเนื้อหาการเรียนรู้ระดับมัธยมศึกษาที่เคารพสิทธิของผู้สร้างสรรค์ผลงาน
+            คัดกรองคุณภาพเชิงวิชาการ ป้องกันการคัดลอกด้วยระบบลายน้ำและ DRM และจัดพื้นที่ถาม-ตอบภายใต้การดูแล
           </p>
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <button type="button" class="btn btn-primary" data-go-tab="reader">ทดลองเปิดโหมดอ่านชีต</button>
-            <button type="button" class="btn btn-secondary" data-go-tab="creator">คำนวณรายได้ผู้สร้าง</button>
+            <button type="button" class="btn btn-primary" data-go-tab="reader">เปิดโหมดอ่านชีต</button>
+            <button type="button" class="btn btn-secondary" data-go-tab="creator">คำนวณราคาและรายได้ผู้สร้าง</button>
           </div>
         </div>
 
         <div class="hero-stats">
           <div class="stat-item">
             <div class="stat-num">100% + 30%</div>
-            <div class="stat-label">ผู้สร้างได้รับเต็มราคาที่ตั้ง + ค่าบริการแพลตฟอร์ม 30%</div>
+            <div class="stat-label">ผู้สร้างได้รับราคาสุทธิ 100% และคิดค่าบริการแพลตฟอร์ม 30%</div>
           </div>
           <div class="stat-item">
             <div class="stat-num">60 บาท / ชิ้น</div>
-            <div class="stat-label">ค่าคิวตรวจคุณภาพ Academic Verified (โปร่งใส ไม่ขายพื้นที่โฆษณา)</div>
+            <div class="stat-label">ค่าดำเนินการคิวตรวจสอบคุณภาพ Academic Verified</div>
           </div>
           <div class="stat-item">
             <div class="stat-num">DRM & Q&A</div>
-            <div class="stat-label">ลายน้ำระบุตัวตน ป้องกันการคัดลอก และห้องถาม-ตอบภายใต้การดูแล</div>
+            <div class="stat-label">ลายน้ำระบุตัวตน มาตรการป้องกันการคัดลอก และห้องถาม-ตอบที่กำกับดูแลได้</div>
           </div>
         </div>
       </div>
@@ -632,8 +632,8 @@
         <input
           type="text"
           id="search-notes"
-          placeholder="ค้นหาหัวข้อสรุป เช่น ภาษาพูดภาษาเขียน, เซลล์..."
-          style="max-width: 280px;"
+          placeholder="ค้นหาหัวข้อสรุป เช่น ภาษาพูดภาษาเขียน, เซลล์"
+          style="max-width: 300px;"
         />
       </div>
 
@@ -644,44 +644,44 @@
     <section id="tab-reader" class="section-view">
       <div class="toolbar">
         <div>
-          <h2>โหมดอ่านชีตแบบป้องกันการคัดลอก (DRM & ลายน้ำไดนามิก)</h2>
-          <p class="meta">จำลองการแสดงผลเมื่อผู้เรียนเปิดอ่านชีตจริง ปิดการคลิกขวา การพิมพ์ และฝังรหัสผู้ใช้งาน</p>
+          <h2>โหมดอ่านชีตแบบป้องกันการคัดลอก (DRM และลายน้ำระบุตัวตน)</h2>
+          <p class="meta">จำลองการแสดงผลเมื่อผู้เรียนเปิดอ่านเอกสาร ปิดการคลิกขวา การพิมพ์ และฝังรหัสประจำตัวผู้ใช้งาน</p>
         </div>
         <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
           <input
             type="text"
             id="reader-id-input"
             value="STUDENT-M308-042"
-            style="width: 200px;"
+            style="width: 210px;"
             aria-label="รหัสผู้ใช้งานสำหรับลายน้ำ"
           />
-          <button type="button" class="btn btn-secondary" id="toggle-shield-btn">สลับโหมดพร่าเมื่อสลับหน้าจอ</button>
+          <button type="button" class="btn btn-secondary" id="toggle-shield-btn">เปิด/ปิดโหมดพร่าเนื้อหา</button>
         </div>
       </div>
 
       <div class="reader-shell" id="reader-box">
         <div class="watermark-layer" id="watermark-layer"></div>
         <div class="drm-banner">
-          <span>🔒 ป้องกันการพิมพ์ การแคปหน้าจอแบบคัดลอกข้อความ และฝังลายน้ำประจำตัวผู้เรียนอัตโนมัติ</span>
-          <strong id="active-note-title">สรุป: ภาษาพูด vs ภาษาเขียน</strong>
+          <span>ระบบป้องกันการพิมพ์ การคัดลอกเนื้อหา และฝังลายน้ำระบุตัวตนของผู้ใช้งาน</span>
+          <strong id="active-note-title">สรุป: ภาษาพูดและภาษาเขียน</strong>
         </div>
 
         <div class="reader-content" id="reader-body">
-          <h3>1. ความแตกต่างพื้นฐานระหว่างภาษาพูดและภาษาเขียน</h3>
+          <h3>1. ลักษณะเฉพาะของภาษาพูดและภาษาเขียน</h3>
           <p style="margin: 8px 0 14px;">
-            <strong>ภาษาพูด</strong> เน้นความฉับไว เป็นกันเอง ใช้ถ้อยคำสั้น กระชับ มีน้ำเสียง สีหน้า และท่าทางช่วยสื่อความหมาย
-            มักยืดหยุ่นตามบริบทของผู้ฟัง ขณะที่ <strong>ภาษาเขียน</strong> เน้นความถูกต้องตามหลักไวยากรณ์ ความชัดเจน
-            ลำดับเหตุผลที่เป็นระบบ และสามารถตรวจสอบทบทวนได้โดยไม่ต้องอาศัยบริบท ณ ขณะนั้น
+            <strong>ภาษาพูด</strong> มุ่งเน้นความฉับไว ความเป็นกันเอง และการใช้ถ้อยคำที่กระชับ โดยมีน้ำเสียง สีหน้า
+            และบริบทของผู้สื่อสารช่วยประกอบความเข้าใจ ส่วน <strong>ภาษาเขียน</strong> มุ่งเน้นความถูกต้องตามหลักภาษา
+            ความชัดเจน การเรียบเรียงอย่างเป็นระบบ และสามารถตรวจสอบความหมายได้โดยไม่ต้องอาศัยบริบทเฉพาะหน้า
           </p>
-          <h3>2. การเลือกใช้ให้เหมาะสมกับสถานการณ์</h3>
+          <h3>2. แนวทางการเลือกใช้ให้เหมาะสมกับวัตถุประสงค์</h3>
           <p style="margin: 8px 0 14px;">
-            ในการนำเสนอหน้าชั้นเรียนหรือการสนทนาทั่วไป สามารถใช้ภาษาพูดที่สุภาพและชัดเจนได้
-            แต่เมื่อเขียนรายงานวิจัย บทความทางวิชาการ หรือเอกสารทางการ ควรปรับสำนวนให้เป็นทางการ ลดคำฟุ่มเฟือย
-            และใช้คำศัพท์เฉพาะทางอย่างถูกต้อง
+            การสื่อสารในชั้นเรียนหรือการสนทนาทั่วไปสามารถใช้ภาษาพูดที่สุภาพและชัดเจนได้
+            ขณะที่การจัดทำรายงานวิชาการ บทความ หรือเอกสารทางการ ควรใช้ภาษาเขียนที่เป็นทางการ หลีกเลี่ยงคำฟุ่มเฟือย
+            และเลือกใช้ศัพท์เฉพาะทางอย่างถูกต้องเหมาะสม
           </p>
           <div class="price-box">
-            <strong>หมายเหตุด้านจริยธรรม:</strong> ชีตนี้จัดทำเพื่อทบทวนความเข้าใจและต่อยอดการเรียนรู้ด้วยตนเอง
-            ไม่อนุญาตให้นำไปเผยแพร่ซ้ำหรือแอบอ้างเป็นผลงานของผู้อื่น
+            <strong>ข้อกำหนดด้านจริยธรรมทางวิชาการ:</strong> เอกสารสรุปนี้จัดทำขึ้นเพื่อการทบทวนความรู้และการศึกษาด้วยตนเอง
+            ห้ามนำไปทำซ้ำ เผยแพร่ต่อ หรือแอบอ้างเป็นผลงานของผู้อื่นโดยไม่ได้รับอนุญาต
           </div>
         </div>
       </div>
@@ -692,9 +692,9 @@
       <div class="grid-2">
         <div class="card">
           <div>
-            <h2>เครื่องคำนวณราคา & รายได้ผู้สร้าง</h2>
+            <h2>เครื่องคำนวณราคาและรายได้ผู้สร้าง</h2>
             <p class="meta" style="margin-top:4px;">
-              ผู้สร้างกำหนดราคาสุทธิของตนเองได้เต็มจำนวน (100%) และแพลตฟอร์มบวกค่าบริการเพิ่ม 30%
+              ผู้สร้างกำหนดราคาสุทธิของตนเองได้เต็มจำนวน (100%) และระบบคำนวณค่าบริการแพลตฟอร์มเพิ่มเติม 30%
             </p>
 
             <div class="form-row" style="margin-top:16px;">
@@ -705,7 +705,7 @@
             <div class="form-row">
               <label>
                 <input type="checkbox" id="want-vetting" />
-                ขอคิวตรวจคุณภาพ <strong>Academic Verified</strong> (+60 บาท / ชิ้น)
+                ขอรับบริการตรวจสอบคุณภาพ <strong>Academic Verified</strong> (+60 บาท ต่อชิ้นงาน)
               </label>
             </div>
 
@@ -719,48 +719,48 @@
                 <strong id="calc-fee">15.00 บาท</strong>
               </div>
               <div class="summary-line">
-                <span>ค่าคิวตรวจสอบคุณภาพ (ครั้งเดียว)</span>
+                <span>ค่าคิวตรวจสอบคุณภาพ</span>
                 <strong id="calc-vetting">0.00 บาท</strong>
               </div>
               <div class="summary-line total">
-                <span>ราคาขายหน้าเว็บต่อชุด</span>
+                <span>ราคาจำหน่ายหน้าแพลตฟอร์มต่อชุด</span>
                 <span id="calc-total">65.00 บาท</span>
               </div>
             </div>
           </div>
           <button type="button" class="btn btn-primary" id="mock-publish-btn">
-            จำลองส่งคำขอเผยแพร่ชีต
+            บันทึกโครงสร้างราคาสำหรับเผยแพร่
           </button>
         </div>
 
         <div class="card">
           <div>
-            <h2>ระบบคัดกรองคุณภาพ & ติวเตอร์รับรอง</h2>
+            <h2>ระบบคัดกรองคุณภาพและการรับรองทางวิชาการ</h2>
             <p class="meta" style="margin-top:4px;">
-              ทุกชิ้นงานที่ขอตรารับรอง Academic Verified จะเข้าคิวตรวจสอบความถูกต้องทางวิชาการและความเป็นต้นฉบับ
+              ชิ้นงานที่ส่งเข้ารับการรับรอง Academic Verified จะเข้าสู่คิวตรวจสอบความถูกต้องของเนื้อหาและความเป็นต้นฉบับ
             </p>
 
             <div class="form-row" style="margin-top:16px;">
-              <label for="vet-title">ชื่อชีตหรือหัวข้อที่ส่งตรวจ</label>
-              <input type="text" id="vet-title" placeholder="เช่น สรุปชีววิทยา ระบบย่อยอาหาร ม.ต้น" />
+              <label for="vet-title">ชื่อเอกสารสรุปหรือหัวข้อที่ส่งตรวจสอบ</label>
+              <input type="text" id="vet-title" placeholder="เช่น สรุปชีววิทยา ระบบย่อยอาหาร" />
             </div>
             <div class="form-row">
-              <label for="vet-subject">กลุ่มสาระ / หมวดวิชา</label>
+              <label for="vet-subject">กลุ่มสาระการเรียนรู้</label>
               <select id="vet-subject">
                 <option>ภาษาไทย</option>
                 <option>วิทยาศาสตร์</option>
                 <option>คณิตศาสตร์</option>
                 <option>ภาษาอังกฤษ</option>
-                <option>สังคมศึกษา</option>
+                <option>สังคมศึกษา ศาสนา และวัฒนธรรม</option>
               </select>
             </div>
             <div class="form-row">
-              <label for="vet-note">แหล่งอ้างอิงหรือสรุปใจความสำคัญ</label>
-              <textarea id="vet-note" rows="3" placeholder="ระบุแหล่งอ้างอิงตำราหรือขอบเขตเนื้อหา..."></textarea>
+              <label for="vet-note">แหล่งอ้างอิงหรือขอบเขตเนื้อหาโดยสังเขป</label>
+              <textarea id="vet-note" rows="3" placeholder="ระบุตำราเรียน เอกสารอ้างอิง หรือขอบเขตเนื้อหา"></textarea>
             </div>
           </div>
           <button type="button" class="btn btn-secondary" id="submit-vet-btn">
-            ส่งเข้าคิวตรวจสอบ (ค่าคิว 60 บาท)
+            ส่งคำขอเข้าคิวตรวจสอบคุณภาพ (60 บาท)
           </button>
         </div>
       </div>
@@ -771,35 +771,35 @@
       <div class="grid-2">
         <div class="card">
           <div>
-            <h2>ควิซทบทวนไว (Rapid Check)</h2>
-            <p class="meta" style="margin-top:4px;">ทดสอบความเข้าใจหลังอ่านชีต เพื่อเปลี่ยนจากการจำสู่การนำไปใช้</p>
+            <h2>แบบทดสอบทบทวนความเข้าใจ</h2>
+            <p class="meta" style="margin-top:4px;">ประเมินความเข้าใจหลังอ่านเอกสารสรุปเพื่อส่งเสริมการทบทวนอย่างมีประสิทธิภาพ</p>
 
             <div id="quiz-container" style="margin-top:16px;"></div>
           </div>
           <div style="display:flex; justify-content:space-between; align-items:center;">
             <span class="meta" id="quiz-score">คะแนน: 0 / 2</span>
-            <button type="button" class="btn btn-secondary" id="reset-quiz-btn">ทำใหม่อีกครั้ง</button>
+            <button type="button" class="btn btn-secondary" id="reset-quiz-btn">เริ่มทำแบบทดสอบใหม่</button>
           </div>
         </div>
 
         <div class="card">
           <div>
-            <h2>ห้องถาม-ตอบ Q&A ภายใต้การดูแล</h2>
+            <h2>พื้นที่ถาม-ตอบภายใต้การกำกับดูแล</h2>
             <p class="meta" style="margin-top:4px;">
-              ใช้นามแฝงที่ปลอดภัยและมีระบบช่วยกลั่นกรองข้อความเพื่อรักษาบรรยากาศการเรียนรู้อย่างสร้างสรรค์
+              ใช้งานภายใต้นามแฝงที่เหมาะสมและมีระบบช่วยกลั่นกรองข้อความเพื่อรักษาบรรยากาศทางวิชาการ
             </p>
 
             <div class="chat-box" id="chat-box" style="margin-top:14px;">
               <div class="msg msg-peer">
-                <div class="msg-meta">ผู้ช่วยทบทวน wise up • ปลอดภัยและตรวจสอบได้</div>
-                สงสัยตรงไหนเกี่ยวกับเนื้อหาหรือการเลือกใช้ภาษา ถามได้เลยนะคะ เดี๋ยวช่วยสรุปจุดสำคัญให้ค่ะ
+                <div class="msg-meta">ระบบช่วยทบทวน wise up • อยู่ภายใต้การกำกับดูแล</div>
+                ยินดีต้อนรับสู่พื้นที่ถาม-ตอบเชิงวิชาการ สามารถสอบถามข้อสงสัยเกี่ยวกับเนื้อหาหรือหลักการของระบบได้ตามหัวข้อบทเรียน
               </div>
             </div>
           </div>
 
           <div style="display:flex; gap:8px;">
-            <input type="text" id="chat-input" placeholder="พิมพ์คำถามเรื่องบทเรียน..." />
-            <button type="button" class="btn btn-primary" id="send-chat-btn">ส่ง</button>
+            <input type="text" id="chat-input" placeholder="พิมพ์คำถามเชิงวิชาการ" />
+            <button type="button" class="btn btn-primary" id="send-chat-btn">ส่งคำถาม</button>
           </div>
         </div>
       </div>
@@ -814,53 +814,53 @@
         {
           id: 1,
           subject: "ภาษาไทย",
-          title: "ภาษาพูด vs ภาษาเขียน & การเลือกใช้ระดับภาษา",
-          author: "นามแฝง: ปากกาหมึกซึม",
+          title: "ภาษาพูดและภาษาเขียน รวมถึงการเลือกใช้ระดับภาษา",
+          author: "ผู้สร้างสรรค์ (นามแฝง): ปากกาหมึกซึม",
           verified: true,
           netPrice: 40,
-          summary: "เปรียบเทียบลักษณะเฉพาะ ตัวอย่างการปรับประโยค และจุดที่มักสับสนในข้อสอบและงานเขียน"
+          summary: "สรุปความแตกต่างเชิงโครงสร้าง ตัวอย่างการปรับถ้อยคำ และข้อควรระวังในการใช้ภาษาให้เหมาะสมกับบริบท"
         },
         {
           id: 2,
           subject: "วิทยาศาสตร์",
-          title: "โครงสร้างเซลล์ & การลำเลียงสารผ่านเยื่อหุ้มเซลล์",
-          author: "นามแฝง: แล็บจิ๋ว",
+          title: "โครงสร้างเซลล์และการลำเลียงสารผ่านเยื่อหุ้มเซลล์",
+          author: "ผู้สร้างสรรค์ (นามแฝง): แล็บจิ๋ว",
           verified: true,
           netPrice: 55,
-          summary: "สรุปออแกเนลล์สำคัญ ออสโมซิส แอกทีฟทรานสปอร์ต พร้อมแผนภาพเข้าใจง่าย"
+          summary: "สรุปหน้าที่ของออร์แกเนลล์ กระบวนการออสโมซิส การแพร่ และการลำเลียงสารแบบใช้พลังงาน"
         },
         {
           id: 3,
           subject: "คณิตศาสตร์",
-          title: "สมการเชิงเส้นและกราฟ ฉบับทบทวนก่อนสอบ",
-          author: "นามแฝง: เส้นตรงสีเขียว",
+          title: "สมการเชิงเส้นและกราฟ สำหรับการทบทวนเนื้อหา",
+          author: "ผู้สร้างสรรค์ (นามแฝง): เส้นตรงสีเขียว",
           verified: false,
           netPrice: 35,
-          summary: "รวมสูตรสำคัญ ตัวอย่างโจทย์แยกตามระดับความยาก และข้อควรระวังเรื่องเครื่องหมาย"
+          summary: "รวบรวมหลักการแก้สมการ ตัวอย่างการวิเคราะห์กราฟ และข้อผิดพลาดที่พบบ่อยในการคำนวณ"
         },
         {
           id: 4,
           subject: "ภาษาอังกฤษ",
-          title: "Tenses & Connectors สำหรับการอ่านจับใจความ",
-          author: "นามแฝง: LexiNote",
+          title: "Tenses และ Connectors เพื่อการอ่านจับใจความ",
+          author: "ผู้สร้างสรรค์ (นามแฝง): LexiNote",
           verified: true,
           netPrice: 45,
-          summary: "จับคู่บริบทเวลากับคำเชื่อมที่พบบ่อย พร้อมเทคนิคเดาศัพท์จากบริบทแวดล้อม"
+          summary: "สรุปการใช้กาลและคำเชื่อมที่ทำหน้าที่แสดงความสัมพันธ์ของประโยคในบทอ่านเชิงวิชาการ"
         }
       ];
 
       const quizData = [
         {
-          q: "ข้อใดอธิบาย 'ภาษาเขียน' ได้ถูกต้องที่สุด?",
+          q: "ข้อใดอธิบายลักษณะของ 'ภาษาเขียน' ได้ถูกต้องที่สุด",
           options: [
-            "ใช้คำสั้นกระชับและพึ่งพาน้ำเสียงเป็นหลัก",
-            "เป็นระบบและชัดเจน ตรวจสอบความหมายได้แม้ไม่มีผู้พูดอยู่ตรงนั้น",
-            "ใช้คำแสลงได้ไม่จำกัดเพื่อความสนิทสนม"
+            "ใช้ถ้อยคำสั้นกระชับและอาศัยน้ำเสียงของผู้พูดเป็นสำคัญ",
+            "เรียบเรียงอย่างเป็นระบบและชัดเจน สามารถตรวจสอบความหมายได้โดยไม่ต้องอาศัยบริบทเฉพาะหน้า",
+            "ใช้ภาษาพูดหรือคำแสลงได้ตามความสะดวกของผู้เขียน"
           ],
           answer: 1
         },
         {
-          q: "หากผู้สร้างตั้งราคาสุทธิไว้ 100 บาท และแพลตฟอร์มบวกค่าบริการ 30% ราคาขายหน้าเว็บจะเป็นเท่าไร?",
+          q: "หากผู้สร้างกำหนดราคาสุทธิไว้ 100 บาท และระบบบวกค่าบริการแพลตฟอร์ม 30% ราคาจำหน่ายหน้าแพลตฟอร์มจะเป็นเท่าใด",
           options: [
             "100 บาท",
             "120 บาท",
@@ -910,7 +910,7 @@
         if (titleEl) titleEl.textContent = "สรุป: " + title;
         switchTab("reader");
         updateWatermark();
-        showToast("เปิดชีตในโหมดป้องกันการคัดลอกพร้อมลายน้ำแล้วค่ะ");
+        showToast("เปิดเอกสารในโหมดป้องกันการคัดลอกพร้อมลายน้ำระบุตัวตนแล้ว");
       }
 
       function renderNotes() {
@@ -940,7 +940,7 @@
                     '<span class="badge badge-blue">' + escapeHtml(item.subject) + "</span>" +
                     (item.verified
                       ? '<span class="badge badge-verified">✓ Academic Verified</span>'
-                      : '<span class="badge badge-warm">รอตรวจคุณภาพ</span>') +
+                      : '<span class="badge badge-warm">อยู่ระหว่างรอตรวจสอบคุณภาพ</span>') +
                   "</div>" +
                   "<h3>" + escapeHtml(item.title) + "</h3>" +
                   '<p class="meta">' + escapeHtml(item.author) + "</p>" +
@@ -949,7 +949,7 @@
                 "<div>" +
                   '<div class="price-box" style="margin-bottom:12px;">' +
                     '<div class="price-main">' + totalPrice + " บาท</div>" +
-                    '<div class="meta">ผู้สร้างรับ ' + item.netPrice + " บาท (100%) + ค่าแพลตฟอร์ม " + fee + " บาท (30%)</div>" +
+                    '<div class="meta">ผู้สร้างรับ ' + item.netPrice + " บาท (100%) และค่าบริการแพลตฟอร์ม " + fee + " บาท (30%)</div>" +
                   "</div>" +
                   '<button type="button" class="btn btn-primary open-reader-btn" style="width:100%;" data-title="' + escapeHtml(item.title) + '">' +
                     "เปิดอ่านในโหมด DRM" +
@@ -962,7 +962,7 @@
 
         grid.querySelectorAll(".open-reader-btn").forEach((btn) => {
           btn.addEventListener("click", () => {
-            openInReader(btn.getAttribute("data-title") || "ชีตสรุป");
+            openInReader(btn.getAttribute("data-title") || "เอกสารสรุป");
           });
         });
       }
@@ -986,10 +986,10 @@
         const noteInput = document.getElementById("vet-note");
         const title = ((titleInput && titleInput.value) || "").trim();
         if (!title) {
-          showToast("กรุณากรอกชื่อชีตหรือหัวข้อก่อนส่งเข้าคิวค่ะ");
+          showToast("กรุณาระบุชื่อเอกสารสรุปหรือหัวข้อก่อนส่งคำขอตรวจสอบคุณภาพ");
           return;
         }
-        showToast('ส่ง "' + title + '" เข้าคิว Academic Verified (60 บาท) เรียบร้อยแล้วค่ะ');
+        showToast('บันทึกคำขอตรวจสอบคุณภาพ "' + title + '" (ค่าดำเนินการ 60 บาท) เรียบร้อยแล้ว');
         if (titleInput) titleInput.value = "";
         if (noteInput) noteInput.value = "";
       }
@@ -1049,7 +1049,7 @@
 
         box.innerHTML +=
           '<div class="msg msg-user">' +
-            '<div class="msg-meta">คุณ (นามแฝงผู้เรียน)</div>' +
+            '<div class="msg-meta">ผู้ใช้งาน (นามแฝงผู้เรียน)</div>' +
             escapeHtml(text) +
           "</div>";
         input.value = "";
@@ -1057,8 +1057,8 @@
         setTimeout(() => {
           box.innerHTML +=
             '<div class="msg msg-peer">' +
-              '<div class="msg-meta">ผู้ช่วยทบทวน wise up</div>' +
-              'รับคำถามเรื่อง "' + escapeHtml(text) + '" แล้วค่ะ แนะนำให้เริ่มทบทวนนิยามหลักก่อน แล้วลองทำควิซสั้นๆ เพื่อเช็กจุดที่ยังไม่แม่นนะคะ' +
+              '<div class="msg-meta">ระบบช่วยทบทวน wise up</div>' +
+              'ได้รับคำถามเกี่ยวกับ "' + escapeHtml(text) + '" แล้ว แนะนำให้ทบทวนนิยามและหลักการสำคัญของหัวข้อนี้ประกอบกับแบบทดสอบเพื่อตรวจสอบความเข้าใจ' +
             "</div>";
           box.scrollTop = box.scrollHeight;
         }, 300);
@@ -1105,18 +1105,18 @@
         privacyShield = !privacyShield;
         const box = document.getElementById("reader-box");
         if (box) box.classList.toggle("blur-shield", privacyShield);
-        showToast(privacyShield ? "เปิดโหมดพร่าเนื้อหาชั่วคราวแล้วค่ะ" : "ปิดโหมดพร่าเนื้อหาแล้วค่ะ");
+        showToast(privacyShield ? "เปิดใช้งานโหมดพร่าเนื้อหาแล้ว" : "ปิดใช้งานโหมดพร่าเนื้อหาแล้ว");
       });
 
       document.getElementById("reader-box")?.addEventListener("contextmenu", (e) => {
         e.preventDefault();
-        showToast("🔒 ปิดการคลิกขวาเพื่อปกป้องไฟล์สรุป");
+        showToast("ปิดการคลิกขวาเพื่อคุ้มครองเนื้อหาเอกสารสรุป");
       });
 
       document.getElementById("creator-net-price")?.addEventListener("input", calcPrice);
       document.getElementById("want-vetting")?.addEventListener("change", calcPrice);
       document.getElementById("mock-publish-btn")?.addEventListener("click", () => {
-        showToast("บันทึกโครงสร้างราคาลงใบคำขอเผยแพร่ชีตแล้วค่ะ");
+        showToast("บันทึกโครงสร้างราคาลงแบบร่างการเผยแพร่เรียบร้อยแล้ว");
       });
       document.getElementById("submit-vet-btn")?.addEventListener("click", submitVetting);
 

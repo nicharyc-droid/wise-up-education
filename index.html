@@ -39,12 +39,11 @@
       min-height: 100vh;
     }
 
-    /* Header / Nav */
     header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(250, 249, 246, 0.92);
+      background: rgba(250, 249, 246, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -112,7 +111,6 @@
       color: #fff;
     }
 
-    /* Main Container */
     main {
       max-width: 1160px;
       margin: 0 auto;
@@ -125,7 +123,7 @@
 
     .section-view.active {
       display: block;
-      animation: fadeIn 0.25s ease;
+      animation: fadeIn 0.22s ease;
     }
 
     @keyframes fadeIn {
@@ -133,7 +131,6 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Hero Banner */
     .hero {
       background: linear-gradient(135deg, #EEF4EF 0%, #FAF9F6 65%, #E3EEF5 100%);
       border: 1px solid var(--border);
@@ -262,7 +259,6 @@
       color: var(--muted);
     }
 
-    /* Filter & Grid */
     .toolbar {
       display: flex;
       justify-content: space-between;
@@ -351,7 +347,6 @@
       color: var(--sage-dark);
     }
 
-    /* Protected Reader */
     .reader-shell {
       position: relative;
       background: var(--bg-card);
@@ -409,7 +404,6 @@
       filter: blur(10px);
     }
 
-    /* Calculator & Forms */
     .form-row {
       display: grid;
       gap: 8px;
@@ -459,7 +453,6 @@
       color: var(--sage-dark);
     }
 
-    /* Quiz & Chat */
     .quiz-option {
       display: block;
       width: 100%;
@@ -564,7 +557,7 @@
 <body>
   <header>
     <div class="nav-wrap">
-      <a href="#market" class="brand" onclick="switchTab('market'); return false;">
+      <a href="#market" class="brand" data-go-tab="market">
         <svg width="42" height="42" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="wise up logo">
           <rect width="64" height="64" rx="16" fill="#DCEAE0" />
           <path d="M14 45C20 42 27 43 32 47C37 43 44 42 50 45V53C44 50 37 51 32 54C27 51 20 50 14 53V45Z" fill="#FFFFFF" stroke="#1E2923" stroke-width="2.2" stroke-linejoin="round" />
@@ -583,10 +576,10 @@
       </a>
 
       <nav class="nav-tabs" aria-label="Main navigation">
-        <button class="tab-btn active" data-tab="market" onclick="switchTab('market')">คลังชีตสรุป</button>
-        <button class="tab-btn" data-tab="reader" onclick="switchTab('reader')">โหมดอ่าน & DRM</button>
-        <button class="tab-btn" data-tab="creator" onclick="switchTab('creator')">คำนวณราคา & ตรวจคุณภาพ</button>
-        <button class="tab-btn" data-tab="quiz" onclick="switchTab('quiz')">ควิซ & แชท Q&A</button>
+        <button type="button" class="tab-btn active" data-tab="market">คลังชีตสรุป</button>
+        <button type="button" class="tab-btn" data-tab="reader">โหมดอ่าน & DRM</button>
+        <button type="button" class="tab-btn" data-tab="creator">คำนวณราคา & ตรวจคุณภาพ</button>
+        <button type="button" class="tab-btn" data-tab="quiz">ควิซ & แชท Q&A</button>
       </nav>
     </div>
   </header>
@@ -607,8 +600,8 @@
             คัดกรองคุณภาพเชิงวิชาการ ปกป้องไฟล์ด้วยระบบลายน้ำและ DRM และเปิดพื้นที่ถาม-ตอบอย่างปลอดภัย
           </p>
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <button class="btn btn-primary" onclick="switchTab('reader')">ทดลองเปิดโหมดอ่านชีต</button>
-            <button class="btn btn-secondary" onclick="switchTab('creator')">คำนวณรายได้ผู้สร้าง</button>
+            <button type="button" class="btn btn-primary" data-go-tab="reader">ทดลองเปิดโหมดอ่านชีต</button>
+            <button type="button" class="btn btn-secondary" data-go-tab="creator">คำนวณรายได้ผู้สร้าง</button>
           </div>
         </div>
 
@@ -630,17 +623,16 @@
 
       <div class="toolbar">
         <div class="filter-group" id="subject-filters">
-          <button class="chip active" data-subject="all" onclick="filterNotes('all', this)">ทั้งหมด</button>
-          <button class="chip" data-subject="ภาษาไทย" onclick="filterNotes('ภาษาไทย', this)">ภาษาไทย</button>
-          <button class="chip" data-subject="วิทยาศาสตร์" onclick="filterNotes('วิทยาศาสตร์', this)">วิทยาศาสตร์</button>
-          <button class="chip" data-subject="คณิตศาสตร์" onclick="filterNotes('คณิตศาสตร์', this)">คณิตศาสตร์</button>
-          <button class="chip" data-subject="ภาษาอังกฤษ" onclick="filterNotes('ภาษาอังกฤษ', this)">ภาษาอังกฤษ</button>
+          <button type="button" class="chip active" data-subject="all">ทั้งหมด</button>
+          <button type="button" class="chip" data-subject="ภาษาไทย">ภาษาไทย</button>
+          <button type="button" class="chip" data-subject="วิทยาศาสตร์">วิทยาศาสตร์</button>
+          <button type="button" class="chip" data-subject="คณิตศาสตร์">คณิตศาสตร์</button>
+          <button type="button" class="chip" data-subject="ภาษาอังกฤษ">ภาษาอังกฤษ</button>
         </div>
         <input
           type="text"
           id="search-notes"
           placeholder="ค้นหาหัวข้อสรุป เช่น ภาษาพูดภาษาเขียน, เซลล์..."
-          oninput="renderNotes()"
           style="max-width: 280px;"
         />
       </div>
@@ -660,15 +652,14 @@
             type="text"
             id="reader-id-input"
             value="STUDENT-M308-042"
-            oninput="updateWatermark()"
             style="width: 200px;"
             aria-label="รหัสผู้ใช้งานสำหรับลายน้ำ"
           />
-          <button class="btn btn-secondary" onclick="togglePrivacyShield()">สลับโหมดพร่าเมื่อสลับหน้าจอ</button>
+          <button type="button" class="btn btn-secondary" id="toggle-shield-btn">สลับโหมดพร่าเมื่อสลับหน้าจอ</button>
         </div>
       </div>
 
-      <div class="reader-shell" id="reader-box" oncontextmenu="handleBlockedAction('ปิดการคลิกขวาเพื่อปกป้องไฟล์สรุป'); return false;">
+      <div class="reader-shell" id="reader-box">
         <div class="watermark-layer" id="watermark-layer"></div>
         <div class="drm-banner">
           <span>🔒 ป้องกันการพิมพ์ การแคปหน้าจอแบบคัดลอกข้อความ และฝังลายน้ำประจำตัวผู้เรียนอัตโนมัติ</span>
@@ -708,12 +699,12 @@
 
             <div class="form-row" style="margin-top:16px;">
               <label for="creator-net-price">ราคาสุทธิที่ผู้สร้างต้องการได้รับ (บาท)</label>
-              <input type="number" id="creator-net-price" value="50" min="0" step="5" oninput="calcPrice()" />
+              <input type="number" id="creator-net-price" value="50" min="0" step="5" />
             </div>
 
             <div class="form-row">
               <label>
-                <input type="checkbox" id="want-vetting" onchange="calcPrice()" />
+                <input type="checkbox" id="want-vetting" />
                 ขอคิวตรวจคุณภาพ <strong>Academic Verified</strong> (+60 บาท / ชิ้น)
               </label>
             </div>
@@ -737,7 +728,7 @@
               </div>
             </div>
           </div>
-          <button class="btn btn-primary" onclick="showToast('บันทึกโครงสร้างราคาลงใบคำขอเผยแพร่ชีตแล้วค่ะ')">
+          <button type="button" class="btn btn-primary" id="mock-publish-btn">
             จำลองส่งคำขอเผยแพร่ชีต
           </button>
         </div>
@@ -768,7 +759,7 @@
               <textarea id="vet-note" rows="3" placeholder="ระบุแหล่งอ้างอิงตำราหรือขอบเขตเนื้อหา..."></textarea>
             </div>
           </div>
-          <button class="btn btn-secondary" onclick="submitVetting()">
+          <button type="button" class="btn btn-secondary" id="submit-vet-btn">
             ส่งเข้าคิวตรวจสอบ (ค่าคิว 60 บาท)
           </button>
         </div>
@@ -787,7 +778,7 @@
           </div>
           <div style="display:flex; justify-content:space-between; align-items:center;">
             <span class="meta" id="quiz-score">คะแนน: 0 / 2</span>
-            <button class="btn btn-secondary" onclick="resetQuiz()">ทำใหม่อีกครั้ง</button>
+            <button type="button" class="btn btn-secondary" id="reset-quiz-btn">ทำใหม่อีกครั้ง</button>
           </div>
         </div>
 
@@ -807,8 +798,8 @@
           </div>
 
           <div style="display:flex; gap:8px;">
-            <input type="text" id="chat-input" placeholder="พิมพ์คำถามเรื่องบทเรียน..." onkeydown="if(event.key==='Enter') sendChat()" />
-            <button class="btn btn-primary" onclick="sendChat()">ส่ง</button>
+            <input type="text" id="chat-input" placeholder="พิมพ์คำถามเรื่องบทเรียน..." />
+            <button type="button" class="btn btn-primary" id="send-chat-btn">ส่ง</button>
           </div>
         </div>
       </div>
@@ -818,269 +809,338 @@
   <div class="toast" id="toast"></div>
 
   <script>
-    const notesData = [
-      {
-        id: 1,
-        subject: "ภาษาไทย",
-        title: "ภาษาพูด vs ภาษาเขียน & การเลือกใช้ระดับภาษา",
-        author: "นามแฝง: ปากกาหมึกซึม",
-        verified: true,
-        netPrice: 40,
-        summary: "เปรียบเทียบลักษณะเฉพาะ ตัวอย่างการปรับประโยค และจุดที่มักสับสนในข้อสอบและงานเขียน"
-      },
-      {
-        id: 2,
-        subject: "วิทยาศาสตร์",
-        title: "โครงสร้างเซลล์ & การลำเลียงสารผ่านเยื่อหุ้มเซลล์",
-        author: "นามแฝง: แล็บจิ๋ว",
-        verified: true,
-        netPrice: 55,
-        summary: "สรุปออแกเนลล์สำคัญ ออสโมซิส แอกทีฟทรานสปอร์ต พร้อมแผนภาพเข้าใจง่าย"
-      },
-      {
-        id: 3,
-        subject: "คณิตศาสตร์",
-        title: "สมการเชิงเส้นและกราฟ ฉบับทบทวนก่อนสอบ",
-        author: "นามแฝง: เส้นตรงสีเขียว",
-        verified: false,
-        netPrice: 35,
-        summary: "รวมสูตรสำคัญ ตัวอย่างโจทย์แยกตามระดับความยาก และข้อควรระวังเรื่องเครื่องหมาย"
-      },
-      {
-        id: 4,
-        subject: "ภาษาอังกฤษ",
-        title: "Tenses & Connectors สำหรับการอ่านจับใจความ",
-        author: "นามแฝง: LexiNote",
-        verified: true,
-        netPrice: 45,
-        summary: "จับคู่บริบทเวลากับคำเชื่อมที่พบบ่อย พร้อมเทคนิคเดาศัพท์จากบริบทแวดล้อม"
+    (function () {
+      const notesData = [
+        {
+          id: 1,
+          subject: "ภาษาไทย",
+          title: "ภาษาพูด vs ภาษาเขียน & การเลือกใช้ระดับภาษา",
+          author: "นามแฝง: ปากกาหมึกซึม",
+          verified: true,
+          netPrice: 40,
+          summary: "เปรียบเทียบลักษณะเฉพาะ ตัวอย่างการปรับประโยค และจุดที่มักสับสนในข้อสอบและงานเขียน"
+        },
+        {
+          id: 2,
+          subject: "วิทยาศาสตร์",
+          title: "โครงสร้างเซลล์ & การลำเลียงสารผ่านเยื่อหุ้มเซลล์",
+          author: "นามแฝง: แล็บจิ๋ว",
+          verified: true,
+          netPrice: 55,
+          summary: "สรุปออแกเนลล์สำคัญ ออสโมซิส แอกทีฟทรานสปอร์ต พร้อมแผนภาพเข้าใจง่าย"
+        },
+        {
+          id: 3,
+          subject: "คณิตศาสตร์",
+          title: "สมการเชิงเส้นและกราฟ ฉบับทบทวนก่อนสอบ",
+          author: "นามแฝง: เส้นตรงสีเขียว",
+          verified: false,
+          netPrice: 35,
+          summary: "รวมสูตรสำคัญ ตัวอย่างโจทย์แยกตามระดับความยาก และข้อควรระวังเรื่องเครื่องหมาย"
+        },
+        {
+          id: 4,
+          subject: "ภาษาอังกฤษ",
+          title: "Tenses & Connectors สำหรับการอ่านจับใจความ",
+          author: "นามแฝง: LexiNote",
+          verified: true,
+          netPrice: 45,
+          summary: "จับคู่บริบทเวลากับคำเชื่อมที่พบบ่อย พร้อมเทคนิคเดาศัพท์จากบริบทแวดล้อม"
+        }
+      ];
+
+      const quizData = [
+        {
+          q: "ข้อใดอธิบาย 'ภาษาเขียน' ได้ถูกต้องที่สุด?",
+          options: [
+            "ใช้คำสั้นกระชับและพึ่งพาน้ำเสียงเป็นหลัก",
+            "เป็นระบบและชัดเจน ตรวจสอบความหมายได้แม้ไม่มีผู้พูดอยู่ตรงนั้น",
+            "ใช้คำแสลงได้ไม่จำกัดเพื่อความสนิทสนม"
+          ],
+          answer: 1
+        },
+        {
+          q: "หากผู้สร้างตั้งราคาสุทธิไว้ 100 บาท และแพลตฟอร์มบวกค่าบริการ 30% ราคาขายหน้าเว็บจะเป็นเท่าไร?",
+          options: [
+            "100 บาท",
+            "120 บาท",
+            "130 บาท"
+          ],
+          answer: 2
+        }
+      ];
+
+      let currentSubject = "all";
+      let quizAnswers = {};
+      let privacyShield = false;
+      let toastTimer = null;
+
+      function showToast(message) {
+        const toast = document.getElementById("toast");
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
       }
-    ];
 
-    const quizData = [
-      {
-        q: "ข้อใดอธิบาย 'ภาษาเขียน' ได้ถูกต้องที่สุด?",
-        options: [
-          "ใช้คำสั้นกระชับและพึ่งพาน้ำเสียงเป็นหลัก",
-          "เป็นระบบและชัดเจน ตรวจสอบความหมายได้แม้ไม่มีผู้พูดอยู่ตรงนั้น",
-          "ใช้คำแสลงได้ไม่จำกัดเพื่อความสนิทสนม"
-        ],
-        answer: 1
-      },
-      {
-        q: "หากผู้สร้างตั้งราคาสุทธิไว้ 100 บาท และแพลตฟอร์มบวกค่าบริการ 30% ราคาขายหน้าเว็บจะเป็นเท่าไร?",
-        options: [
-          "100 บาท",
-          "120 บาท",
-          "130 บาท"
-        ],
-        answer: 2
+      function switchTab(tabName) {
+        document.querySelectorAll(".section-view").forEach((el) => el.classList.remove("active"));
+        document.querySelectorAll(".tab-btn").forEach((btn) => btn.classList.remove("active"));
+
+        const target = document.getElementById("tab-" + tabName);
+        if (target) target.classList.add("active");
+
+        const activeBtn = document.querySelector('.tab-btn[data-tab="' + tabName + '"]');
+        if (activeBtn) activeBtn.classList.add("active");
       }
-    ];
 
-    let currentSubject = "all";
-    let quizAnswers = {};
-    let privacyShield = false;
+      function updateWatermark() {
+        const layer = document.getElementById("watermark-layer");
+        const input = document.getElementById("reader-id-input");
+        if (!layer) return;
+        const idVal = ((input && input.value) || "GUEST-USER").trim() || "GUEST-USER";
+        layer.innerHTML = Array.from({ length: 12 }, () =>
+          '<div class="watermark-item">wise up • ' + escapeHtml(idVal) + "</div>"
+        ).join("");
+      }
 
-    function switchTab(tabName) {
-      document.querySelectorAll(".section-view").forEach(el => el.classList.remove("active"));
-      document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.remove("active"));
+      function openInReader(title) {
+        const titleEl = document.getElementById("active-note-title");
+        if (titleEl) titleEl.textContent = "สรุป: " + title;
+        switchTab("reader");
+        updateWatermark();
+        showToast("เปิดชีตในโหมดป้องกันการคัดลอกพร้อมลายน้ำแล้วค่ะ");
+      }
 
-      const target = document.getElementById("tab-" + tabName);
-      if (target) target.classList.add("active");
+      function renderNotes() {
+        const grid = document.getElementById("notes-grid");
+        const searchEl = document.getElementById("search-notes");
+        if (!grid) return;
 
-      const activeBtn = document.querySelector(`.tab-btn[data-tab="${tabName}"]`);
-      if (activeBtn) activeBtn.classList.add("active");
-    }
+        const keyword = ((searchEl && searchEl.value) || "").trim().toLowerCase();
+        const filtered = notesData.filter((item) => {
+          const matchSubject = currentSubject === "all" || item.subject === currentSubject;
+          const matchText =
+            !keyword ||
+            item.title.toLowerCase().includes(keyword) ||
+            item.summary.toLowerCase().includes(keyword) ||
+            item.subject.toLowerCase().includes(keyword);
+          return matchSubject && matchText;
+        });
 
-    function filterNotes(subject, btn) {
-      currentSubject = subject;
-      document.querySelectorAll("#subject-filters .chip").forEach(c => c.classList.remove("active"));
-      if (btn) btn.classList.add("active");
-      renderNotes();
-    }
+        grid.innerHTML = filtered
+          .map((item) => {
+            const fee = Math.round(item.netPrice * 0.3);
+            const totalPrice = item.netPrice + fee;
+            return (
+              '<article class="card">' +
+                "<div>" +
+                  '<div class="card-top">' +
+                    '<span class="badge badge-blue">' + escapeHtml(item.subject) + "</span>" +
+                    (item.verified
+                      ? '<span class="badge badge-verified">✓ Academic Verified</span>'
+                      : '<span class="badge badge-warm">รอตรวจคุณภาพ</span>') +
+                  "</div>" +
+                  "<h3>" + escapeHtml(item.title) + "</h3>" +
+                  '<p class="meta">' + escapeHtml(item.author) + "</p>" +
+                  '<p style="margin-top:8px; font-size:0.92rem; color:var(--ink);">' + escapeHtml(item.summary) + "</p>" +
+                "</div>" +
+                "<div>" +
+                  '<div class="price-box" style="margin-bottom:12px;">' +
+                    '<div class="price-main">' + totalPrice + " บาท</div>" +
+                    '<div class="meta">ผู้สร้างรับ ' + item.netPrice + " บาท (100%) + ค่าแพลตฟอร์ม " + fee + " บาท (30%)</div>" +
+                  "</div>" +
+                  '<button type="button" class="btn btn-primary open-reader-btn" style="width:100%;" data-title="' + escapeHtml(item.title) + '">' +
+                    "เปิดอ่านในโหมด DRM" +
+                  "</button>" +
+                "</div>" +
+              "</article>"
+            );
+          })
+          .join("");
 
-    function renderNotes() {
-      const grid = document.getElementById("notes-grid");
-      const keyword = (document.getElementById("search-notes")?.value || "").trim().toLowerCase();
+        grid.querySelectorAll(".open-reader-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            openInReader(btn.getAttribute("data-title") || "ชีตสรุป");
+          });
+        });
+      }
 
-      const filtered = notesData.filter(item => {
-        const matchSubject = currentSubject === "all" || item.subject === currentSubject;
-        const matchText =
-          !keyword ||
-          item.title.toLowerCase().includes(keyword) ||
-          item.summary.toLowerCase().includes(keyword) ||
-          item.subject.toLowerCase().includes(keyword);
-        return matchSubject && matchText;
+      function calcPrice() {
+        const netInput = document.getElementById("creator-net-price");
+        const vetCheck = document.getElementById("want-vetting");
+        const net = Math.max(0, Number(netInput && netInput.value) || 0);
+        const vet = vetCheck && vetCheck.checked ? 60 : 0;
+        const fee = net * 0.3;
+        const total = net + fee + vet;
+
+        document.getElementById("calc-creator").textContent = net.toFixed(2) + " บาท";
+        document.getElementById("calc-fee").textContent = fee.toFixed(2) + " บาท";
+        document.getElementById("calc-vetting").textContent = vet.toFixed(2) + " บาท";
+        document.getElementById("calc-total").textContent = total.toFixed(2) + " บาท";
+      }
+
+      function submitVetting() {
+        const titleInput = document.getElementById("vet-title");
+        const noteInput = document.getElementById("vet-note");
+        const title = ((titleInput && titleInput.value) || "").trim();
+        if (!title) {
+          showToast("กรุณากรอกชื่อชีตหรือหัวข้อก่อนส่งเข้าคิวค่ะ");
+          return;
+        }
+        showToast('ส่ง "' + title + '" เข้าคิว Academic Verified (60 บาท) เรียบร้อยแล้วค่ะ');
+        if (titleInput) titleInput.value = "";
+        if (noteInput) noteInput.value = "";
+      }
+
+      function renderQuiz() {
+        const container = document.getElementById("quiz-container");
+        const scoreEl = document.getElementById("quiz-score");
+        if (!container) return;
+
+        container.innerHTML = quizData
+          .map((item, qIdx) => {
+            const chosen = quizAnswers[qIdx];
+            const optionsHtml = item.options
+              .map((opt, oIdx) => {
+                let cls = "quiz-option";
+                if (chosen !== undefined) {
+                  if (oIdx === item.answer) cls += " correct";
+                  else if (oIdx === chosen) cls += " wrong";
+                }
+                return (
+                  '<button type="button" class="' + cls + '" data-q="' + qIdx + '" data-o="' + oIdx + '">' +
+                    escapeHtml(opt) +
+                  "</button>"
+                );
+              })
+              .join("");
+
+            return (
+              '<div style="margin-bottom:18px;">' +
+                '<p style="font-weight:700; margin-bottom:8px;">' + (qIdx + 1) + ". " + escapeHtml(item.q) + "</p>" +
+                optionsHtml +
+              "</div>"
+            );
+          })
+          .join("");
+
+        container.querySelectorAll(".quiz-option").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const qIdx = Number(btn.getAttribute("data-q"));
+            const oIdx = Number(btn.getAttribute("data-o"));
+            quizAnswers[qIdx] = oIdx;
+            renderQuiz();
+          });
+        });
+
+        const score = quizData.reduce((acc, item, idx) => acc + (quizAnswers[idx] === item.answer ? 1 : 0), 0);
+        if (scoreEl) scoreEl.textContent = "คะแนน: " + score + " / " + quizData.length;
+      }
+
+      function sendChat() {
+        const input = document.getElementById("chat-input");
+        const box = document.getElementById("chat-box");
+        if (!input || !box) return;
+
+        const text = input.value.trim();
+        if (!text) return;
+
+        box.innerHTML +=
+          '<div class="msg msg-user">' +
+            '<div class="msg-meta">คุณ (นามแฝงผู้เรียน)</div>' +
+            escapeHtml(text) +
+          "</div>";
+        input.value = "";
+
+        setTimeout(() => {
+          box.innerHTML +=
+            '<div class="msg msg-peer">' +
+              '<div class="msg-meta">ผู้ช่วยทบทวน wise up</div>' +
+              'รับคำถามเรื่อง "' + escapeHtml(text) + '" แล้วค่ะ แนะนำให้เริ่มทบทวนนิยามหลักก่อน แล้วลองทำควิซสั้นๆ เพื่อเช็กจุดที่ยังไม่แม่นนะคะ' +
+            "</div>";
+          box.scrollTop = box.scrollHeight;
+        }, 300);
+
+        box.scrollTop = box.scrollHeight;
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&")
+          .replace(/</g, "<")
+          .replace(/>/g, ">")
+          .replace(/"/g, """);
+      }
+
+      document.querySelectorAll("[data-go-tab]").forEach((el) => {
+        el.addEventListener("click", (e) => {
+          e.preventDefault();
+          const tab = el.getAttribute("data-go-tab");
+          if (tab) switchTab(tab);
+        });
       });
 
-      grid.innerHTML = filtered.map(item => {
-        const fee = Math.round(item.netPrice * 0.3);
-        const totalPrice = item.netPrice + fee;
-        return `
-          <article class="card">
-            <div>
-              <div class="card-top">
-                <span class="badge badge-blue">${item.subject}</span>
-                ${
-                  item.verified
-                    ? `<span class="badge badge-verified">✓ Academic Verified</span>`
-                    : `<span class="badge badge-warm">รอตรวจคุณภาพ</span>`
-                }
-              </div>
-              <h3>${item.title}</h3>
-              <p class="meta">${item.author}</p>
-              <p style="margin-top:8px; font-size:0.92rem; color:var(--ink);">${item.summary}</p>
-            </div>
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const tab = btn.getAttribute("data-tab");
+          if (tab) switchTab(tab);
+        });
+      });
 
-            <div>
-              <div class="price-box" style="margin-bottom:12px;">
-                <div class="price-main">${totalPrice} บาท</div>
-                <div class="meta">ผู้สร้างรับ ${item.netPrice} บาท (100%) + ค่าแพลตฟอร์ม ${fee} บาท (30%)</div>
-              </div>
-              <button class="btn btn-primary" style="width:100%;" onclick="openInReader('${item.title.replace(/'/g, "\\'")}')">
-                เปิดอ่านในโหมด DRM
-              </button>
-            </div>
-          </article>
-        `;
-      }).join("");
-    }
+      document.querySelectorAll("#subject-filters .chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          currentSubject = chip.getAttribute("data-subject") || "all";
+          document.querySelectorAll("#subject-filters .chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          renderNotes();
+        });
+      });
 
-    function openInReader(title) {
-      document.getElementById("active-note-title").textContent = "สรุป: " + title;
-      switchTab("reader");
+      document.getElementById("search-notes")?.addEventListener("input", renderNotes);
+      document.getElementById("reader-id-input")?.addEventListener("input", updateWatermark);
+
+      document.getElementById("toggle-shield-btn")?.addEventListener("click", () => {
+        privacyShield = !privacyShield;
+        const box = document.getElementById("reader-box");
+        if (box) box.classList.toggle("blur-shield", privacyShield);
+        showToast(privacyShield ? "เปิดโหมดพร่าเนื้อหาชั่วคราวแล้วค่ะ" : "ปิดโหมดพร่าเนื้อหาแล้วค่ะ");
+      });
+
+      document.getElementById("reader-box")?.addEventListener("contextmenu", (e) => {
+        e.preventDefault();
+        showToast("🔒 ปิดการคลิกขวาเพื่อปกป้องไฟล์สรุป");
+      });
+
+      document.getElementById("creator-net-price")?.addEventListener("input", calcPrice);
+      document.getElementById("want-vetting")?.addEventListener("change", calcPrice);
+      document.getElementById("mock-publish-btn")?.addEventListener("click", () => {
+        showToast("บันทึกโครงสร้างราคาลงใบคำขอเผยแพร่ชีตแล้วค่ะ");
+      });
+      document.getElementById("submit-vet-btn")?.addEventListener("click", submitVetting);
+
+      document.getElementById("reset-quiz-btn")?.addEventListener("click", () => {
+        quizAnswers = {};
+        renderQuiz();
+      });
+
+      document.getElementById("send-chat-btn")?.addEventListener("click", sendChat);
+      document.getElementById("chat-input")?.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") sendChat();
+      });
+
+      window.addEventListener("blur", () => {
+        if (privacyShield) {
+          document.getElementById("reader-box")?.classList.add("blur-shield");
+        }
+      });
+
+      renderNotes();
       updateWatermark();
-      showToast("เปิดชีตในโหมดป้องกันการคัดลอกพร้อมลายน้ำแล้วค่ะ");
-    }
-
-    function updateWatermark() {
-      const layer = document.getElementById("watermark-layer");
-      const idVal = (document.getElementById("reader-id-input")?.value || "GUEST-USER").trim() || "GUEST-USER";
-      layer.innerHTML = Array.from({ length: 12 }, () =>
-        `<div class="watermark-item">wise up • ${idVal}</div>`
-      ).join("");
-    }
-
-    function togglePrivacyShield() {
-      privacyShield = !privacyShield;
-      document.getElementById("reader-box").classList.toggle("blur-shield", privacyShield);
-      showToast(privacyShield ? "เปิดโหมดพร่าเนื้อหาชั่วคราวแล้วค่ะ" : "ปิดโหมดพร่าเนื้อหาแล้วค่ะ");
-    }
-
-    function handleBlockedAction(msg) {
-      showToast("🔒 " + msg);
-    }
-
-    function calcPrice() {
-      const net = Math.max(0, Number(document.getElementById("creator-net-price").value) || 0);
-      const vet = document.getElementById("want-vetting").checked ? 60 : 0;
-      const fee = net * 0.3;
-      const total = net + fee + vet;
-
-      document.getElementById("calc-creator").textContent = net.toFixed(2) + " บาท";
-      document.getElementById("calc-fee").textContent = fee.toFixed(2) + " บาท";
-      document.getElementById("calc-vetting").textContent = vet.toFixed(2) + " บาท";
-      document.getElementById("calc-total").textContent = total.toFixed(2) + " บาท";
-    }
-
-    function submitVetting() {
-      const title = document.getElementById("vet-title").value.trim();
-      if (!title) {
-        showToast("กรุณากรอกชื่อชีตหรือหัวข้อก่อนส่งเข้าคิวค่ะ");
-        return;
-      }
-      showToast(`ส่ง "${title}" เข้าคิว Academic Verified (60 บาท) เรียบร้อยแล้วค่ะ`);
-      document.getElementById("vet-title").value = "";
-      document.getElementById("vet-note").value = "";
-    }
-
-    function renderQuiz() {
-      const container = document.getElementById("quiz-container");
-      container.innerHTML = quizData.map((item, qIdx) => {
-        const chosen = quizAnswers[qIdx];
-        return `
-          <div style="margin-bottom:18px;">
-            <p style="font-weight:700; margin-bottom:8px;">${qIdx + 1}. ${item.q}</p>
-            ${item.options.map((opt, oIdx) => {
-              let cls = "quiz-option";
-              if (chosen !== undefined) {
-                if (oIdx === item.answer) cls += " correct";
-                else if (oIdx === chosen) cls += " wrong";
-              }
-              return `<button class="${cls}" onclick="answerQuiz(${qIdx}, ${oIdx})">${opt}</button>`;
-            }).join("")}
-          </div>
-        `;
-      }).join("");
-
-      const score = quizData.reduce((acc, item, idx) => acc + (quizAnswers[idx] === item.answer ? 1 : 0), 0);
-      document.getElementById("quiz-score").textContent = `คะแนน: ${score} / ${quizData.length}`;
-    }
-
-    function answerQuiz(qIdx, oIdx) {
-      quizAnswers[qIdx] = oIdx;
+      calcPrice();
       renderQuiz();
-    }
-
-    function resetQuiz() {
-      quizAnswers = {};
-      renderQuiz();
-    }
-
-    function sendChat() {
-      const input = document.getElementById("chat-input");
-      const text = input.value.trim();
-      if (!text) return;
-
-      const box = document.getElementById("chat-box");
-      box.innerHTML += `
-        <div class="msg msg-user">
-          <div class="msg-meta">คุณ (นามแฝงผู้เรียน)</div>
-          ${escapeHtml(text)}
-        </div>
-      `;
-      input.value = "";
-
-      setTimeout(() => {
-        box.innerHTML += `
-          <div class="msg msg-peer">
-            <div class="msg-meta">ผู้ช่วยทบทวน wise up</div>
-            รับคำถามเรื่อง "${escapeHtml(text)}" แล้วค่ะ แนะนำให้เริ่มทบทวนนิยามหลักก่อน แล้วลองทำควิซสั้นๆ เพื่อเช็กจุดที่ยังไม่แม่นนะคะ
-          </div>
-        `;
-        box.scrollTop = box.scrollHeight;
-      }, 350);
-
-      box.scrollTop = box.scrollHeight;
-    }
-
-    function escapeHtml(str) {
-      return str
-        .replace(/&/g, "&")
-        .replace(/</g, "<")
-        .replace(/>/g, ">")
-        .replace(/"/g, """);
-    }
-
-    function showToast(message) {
-      const toast = document.getElementById("toast");
-      toast.textContent = message;
-      toast.classList.add("show");
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
-    }
-
-    window.addEventListener("blur", () => {
-      if (privacyShield) {
-        document.getElementById("reader-box").classList.add("blur-shield");
-      }
-    });
-
-    renderNotes();
-    updateWatermark();
-    calcPrice();
-    renderQuiz();
+    })();
   </script>
 </body>
 </html>
